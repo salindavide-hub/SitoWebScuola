@@ -72,3 +72,68 @@ section {
     object-fit: cover;
     border-radius: 0;
 }
+.Part2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    column-gap: 30px;
+    padding: 50px 5%;
+    width: 100%;
+    min-height: 450px;
+}
+
+.img {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    filter: brightness(0.7);
+}
+
+.titolo {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    align-self: center;
+    justify-self: center;
+    color: #ffffff;
+    font-size: 5vw;
+    font-family: Impact, sans-serif;
+    letter-spacing: 3px;
+    z-index: 2;
+}
+
+.titolo {
+    grid-column: 2;
+    grid-row: 1;
+    color: rgb(10, 29, 61);
+    font-size: 3.5vw;
+    font-family: Impact, sans-serif;
+    letter-spacing: 2px;
+    background-color: #f8f9fa;
+    padding: 30px 30px 10px 30px;
+    border-radius: 10px 10px 0 0;
+}
+
+.curiosita {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 1.2rem;
+    color: #333333;
+    background-color: #f8f9fa;
+    padding: 15px 30px;
+    line-height: 1.5;
+}
+
+.prezzo {
+    grid-column: 2;
+    grid-row: 3;
+    font-size: 1.4rem;
+    color: rgb(10, 29, 61);
+    background-color: #f8f9fa;
+    text-align: right;
+    padding: 20px 30px 30px 30px;
+    border-top: 1px solid #ddd;
+    border-radius: 0 0 10px 10px;
+}
