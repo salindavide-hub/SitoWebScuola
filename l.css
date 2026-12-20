@@ -74,6 +74,11 @@ section{
     margin: 2%;
 }
 
+.card-holder{
+    margin-top: 80px;
+}
+
+
 .cards{
     display: inline-flex;
     justify-content: space-evenly;
