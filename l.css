@@ -74,10 +74,12 @@ section{
     margin: 2%;
 }
 
-.card-holder{
-    margin-top: 80px;
+.card-holder {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
 }
-
 
 .cards{
     display: inline-flex;
