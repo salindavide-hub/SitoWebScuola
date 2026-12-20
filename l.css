@@ -87,6 +87,7 @@ section{
     flex-wrap: wrap;
     flex-direction: row;
     margin: 2%;
+    margin-top: 80px
 }
 
 .card{
