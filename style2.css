@@ -72,6 +72,7 @@ section {
     object-fit: cover;
     border-radius: 0;
 }
+
 .Part2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -82,7 +83,7 @@ section {
     min-height: 450px;
 }
 
-.img {
+.Part2 img {
     grid-column: 1;
     grid-row: 1 / 4;
     width: 100%;
@@ -92,7 +93,7 @@ section {
     filter: brightness(0.7);
 }
 
-.titolo {
+#t  {
     grid-column: 1;
     grid-row: 1 / 4;
     align-self: center;
@@ -104,7 +105,7 @@ section {
     z-index: 2;
 }
 
-.titolo {
+#tt {
     grid-column: 2;
     grid-row: 1;
     color: rgb(10, 29, 61);
