@@ -16,42 +16,40 @@
             <li><a href="#">Check‑in</a></li>
         </ul>
     </section>
+
     <section class="ricerca">
-    <input type="text" placeholder="Partenza">
-    <input type="text" placeholder="Destinazione">
-    
-    <select>
-        <option>Economy</option>
-        <option>Premium Economy</option>
-        <option>Business</option>
-        <option>First Class</option>
-    </select>
-    <select>
-        <option>Andata</option>
-        <option>Andata-Ritorno</option>
-    </select>
-    select>
+        <input type="text" placeholder="Partenza">
+        <input type="text" placeholder="Destinazione">
+        
+        <select>
+            <option>Economy</option>
+            <option>Premium Economy</option>
+            <option>Business</option>
+            <option>First Class</option>
+            <option>Multitratta</option>
+        </select>
 
-    <select id="tipo-viaggio" onchange="bloccaRitorno()">
-        <option value="ar">Andata e ritorno</option>
-        <option value="andata">Solo andata</option>
-    </select>
+        <select id="tipo-viaggio" onchange="bloccaRitorno()">
+            <option value="ar">Andata-Ritorno</option>
+            <option value="andata">Andata</option>
+        </select>
 
-    <input type="date" min="2026-12-20" max="2026-12-31">
-    <input type="date" id="data-ritorno" min="2026-12-20" max="2026-12-31">
-</section>
+        <input type="date" min="2026-12-20" max="2026-12-31">
+        <input type="date" id="data-ritorno" min="2026-12-20" max="2026-12-31">
+    </section>
 
-<script>
-    function bloccaRitorno() {
-        var tipo = document.getElementById("tipo-viaggio").value;
-        var ritorno = document.getElementById("data-ritorno");
+    <script>
+        function bloccaRitorno() {
+            var tipo = document.getElementById("tipo-viaggio").value;
+            var ritorno = document.getElementById("data-ritorno");
 
-        if (tipo == "andata") {
-            ritorno.disabled = true;
-            ritorno.value = "";
-        } else {
-            ritorno.disabled = false;
+            if (tipo == "andata") {
+                ritorno.disabled = true;
+                ritorno.value = "";
+            } else {
+                ritorno.disabled = false;
+            }
         }
-    }
-</script>
-</section>
+    </script>
+</body>
+</html>
