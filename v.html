@@ -30,4 +30,28 @@
         <option>Andata</option>
         <option>Andata-Ritorno</option>
     </select>
+    select>
+
+    <select id="tipo-viaggio" onchange="bloccaRitorno()">
+        <option value="ar">Andata e ritorno</option>
+        <option value="andata">Solo andata</option>
+    </select>
+
+    <input type="date" min="2026-12-20" max="2026-12-31">
+    <input type="date" id="data-ritorno" min="2026-12-20" max="2026-12-31">
+</section>
+
+<script>
+    function bloccaRitorno() {
+        var tipo = document.getElementById("tipo-viaggio").value;
+        var ritorno = document.getElementById("data-ritorno");
+
+        if (tipo == "andata") {
+            ritorno.disabled = true;
+            ritorno.value = "";
+        } else {
+            ritorno.disabled = false;
+        }
+    }
+</script>
 </section>
