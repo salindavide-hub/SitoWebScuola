@@ -78,6 +78,18 @@ section{
     margin-right: 50px;
 }
 
+.Part2 a{
+    float: right;
+    background: rgb(10, 29, 61);
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Impact, sans-serif;
+    font-size: 30px;
+    padding: 15px 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
 #t{
     position: absolute;
     top: 180px;
